@@ -34,6 +34,31 @@
 - [NWB](https://www.nwb.de/)
 - [Beck-Online](https://beck-online.beck.de/)
 
+## 6. Wichtige Steuergesetze und Verknüpfungen
+
+Die aktuelle Fassung, Änderungen und das Inkrafttreten immer zusätzlich über das [Bundesgesetzblatt](https://www.recht.bund.de/) prüfen.
+
+| Bereich | Primärnorm | Offizielle Normquelle | Weitere Primärquellen |
+| --- | --- | --- | --- |
+| Einkommensteuer | EStG | [Einkommensteuergesetz](https://www.gesetze-im-internet.de/estg/) | [BMF](https://www.bundesfinanzministerium.de/) · [BFH](https://www.bundesfinanzhof.de/) · [Einkommensteuer-Richtlinien](https://www.gesetze-im-internet.de/est_r/) |
+| Körperschaftsteuer | KStG | [Körperschaftsteuergesetz](https://www.gesetze-im-internet.de/kstg_1977/) | [KStR](https://www.gesetze-im-internet.de/kstr/) · [BMF](https://www.bundesfinanzministerium.de/) · [BFH](https://www.bundesfinanzhof.de/) |
+| Gewerbesteuer | GewStG | [Gewerbesteuergesetz](https://www.gesetze-im-internet.de/gewstg/) | [GewStR](https://www.gesetze-im-internet.de/gwstr/) · [BMF](https://www.bundesfinanzministerium.de/) |
+| Umsatzsteuer | UStG | [Umsatzsteuergesetz](https://www.gesetze-im-internet.de/ustg_1980/) | [UStAE](https://www.gesetze-im-internet.de/ustae/) · [EUR-Lex MwSt-Systemrichtlinie](https://eur-lex.europa.eu/eli-dir/2006/112/oj) · [BZSt](https://www.bzst.de/) |
+| Abgabenordnung | AO | [Abgabenordnung](https://www.gesetze-im-internet.de/ao_1977/) | [FGO](https://www.gesetze-im-internet.de/fgo/) · [BFH](https://www.bundesfinanzhof.de/) · [BMF](https://www.bundesfinanzministerium.de/) |
+| Finanzgerichtliches Verfahren | FGO | [Finanzgerichtsordnung](https://www.gesetze-im-internet.de/fgo/) | [BFH](https://www.bundesfinanzhof.de/) · jeweilige [Finanzgerichte](https://www.justiz.de/FG/) |
+| Außenprüfung und Betriebsprüfung | AO | [§§ 193 ff. AO](https://www.gesetze-im-internet.de/ao_1977/__193.html) | [BMF AO-Anwendungserlass](https://www.bundesfinanzministerium.de/) · [BStBK](https://www.bstbk.de/) |
+| Erbschaft- und Schenkungsteuer | ErbStG | [Erbschaftsteuer- und Schenkungsteuergesetz](https://www.gesetze-im-internet.de/erbstg_1974/) | [BewG](https://www.gesetze-im-internet.de/bewg/) · [BFH](https://www.bundesfinanzhof.de/) |
+| Grunderwerbsteuer | GrEStG | [Grunderwerbsteuergesetz](https://www.gesetze-im-internet.de/grestg_1983/) | [BMF](https://www.bundesfinanzministerium.de/) · [BFH](https://www.bundesfinanzhof.de/) |
+| Grundsteuer | GrStG, BewG | [Grundsteuergesetz](https://www.gesetze-im-internet.de/grstg_1973/) · [Bewertungsgesetz](https://www.gesetze-im-internet.de/bewg/) | [Grundsteuerreform](https://www.bundesfinanzministerium.de/) · jeweilige Landesgrundsteuergesetze |
+| Bewertung | BewG | [Bewertungsgesetz](https://www.gesetze-im-internet.de/bewg/) | [BFH](https://www.bundesfinanzhof.de/) · [BMF](https://www.bundesfinanzministerium.de/) |
+| Umwandlungen | UmwStG | [Umwandlungssteuergesetz](https://www.gesetze-im-internet.de/umwstg_2006/) | [UmwG](https://www.gesetze-im-internet.de/umwg_1995/) · [BFH](https://www.bundesfinanzhof.de/) |
+| Außensteuergesetz | AStG | [Außensteuergesetz](https://www.gesetze-im-internet.de/astg/) | [AStA](https://www.gesetze-im-internet.de/asta/) · [BZSt](https://www.bzst.de/) · [BMF](https://www.bundesfinanzministerium.de/) |
+| Doppelbesteuerungsabkommen | DBA / OECD-MA | [DBA-Datenbank des BMF](https://www.bundesfinanzministerium.de/De/Navigation/FAQ/Steuerabkommen/steuerabkommen.html) | [BZSt](https://www.bzst.de/) · [EUR-Lex](https://eur-lex.europa.eu/) |
+| Handels- und Bilanzrecht | HGB | [Handelsgesetzbuch](https://www.gesetze-im-internet.de/hgb/) | [EStG § 5](https://www.gesetze-im-internet.de/estg/__5.html) · [KStG](https://www.gesetze-im-internet.de/kstg_1977/) |
+| Lohnsteuer und Sozialversicherung | EStG, AO, SGB IV | [Einkommensteuergesetz](https://www.gesetze-im-internet.de/estg/) · [Abgabenordnung](https://www.gesetze-im-internet.de/ao_1977/) · [SGB IV](https://www.gesetze-im-internet.de/sgb_4/) | [ELSTER](https://www.elster.de/) · [DEÜV-/SV-Meldeportal](https://www.sv-meldeportal.de/) |
+
+Für die in der Tabelle genannten Normen ist die Bearbeitung mit Steuerjahr, Sanktion, Geltungsbeginn und geltender Fassungsstufe zu kennzeichnen. Reine Arbeitsfassungen, Kommentare oder Datenbankauszüge ersetzen weder das Bundesgesetzblatt noch die maßgebliche Einzelprüfung.
+
 ## Prüf- und Zitierregeln
 
 1. Für geltendes Recht immer maßgebliche Fassungen und Stichtag prüfen.

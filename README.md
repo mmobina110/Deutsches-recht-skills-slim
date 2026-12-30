@@ -32,6 +32,8 @@ Die zentrale Quellenliste befindet sich in `references/quellen.md`. Sie priorisi
 4. Steuerberaterkammern, BStBK und DATEV
 5. lizenzierte Datenbanken wie juris, Haufe, NWB und Beck-Online
 
+Die Steuerart-Normenverknüpfungen liegen in `references/steuergesetze.md`. Dort sind EStG, KStG, GewStG, UStG, AO, FGO, ErbStG, GrEStG, GrStG, BewG, UmwStG, AStG, HGB und SGB IV mit amtlichen Quellen verknüpft.
+
 Amtliche Primärquellen sind bei Gesetzesfassung, Inkrafttreten, Fristen und Bindungswirkung vor Kommentaren und kommerziellen Datenbanken zu prüfen. Entscheidungen müssen Gericht, Datum, Aktenzeichen und freie Fundstelle enthalten. Derzeitige Geltung und steuerjahrbezogene Fassungen sind vor der Beratung zu verifizieren.
 
 ## Herkunft
