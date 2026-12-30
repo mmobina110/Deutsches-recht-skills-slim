@@ -1,0 +1,1 @@
+# Deutsches-recht-skills-slim
