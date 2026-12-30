@@ -1,0 +1,26 @@
+{
+  "name": "deutsches-recht-skills-slim",
+  "version": "1.0.0",
+  "description": "Schlanke Auswahl deutscher Steuerrecht-Skills: Triage, Bescheid, Einspruch, Prüfung, Vorsteuer, Lohn, DBA, Immobilien, Erbschaft und Selbstanzeige.",
+  "license": "Apache-2.0 OR MIT",
+  "author": {
+    "name": "mmobina110"
+  },
+  "homepage": "https://github.com/mmobina110/Deutsches-recht-skills-slim",
+  "keywords": [
+    "steuerrecht",
+    "abgabenordnung",
+    "einkommensteuer",
+    "umsatzsteuer",
+    "grundsteuer",
+    "grunderwerbsteuer",
+    "erbschaftsteuer",
+    "lohsteuer",
+    "dba",
+    "finanzamt",
+    "bfh",
+    "einspruch",
+    "außenprüfung",
+    "selbstanzeige"
+  ]
+}
